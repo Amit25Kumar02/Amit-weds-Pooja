@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-great-vibes: "Great Vibes", cursive;
+  --font-cinzel-decorative: "Cinzel Decorative", Georgia, serif;
+  --font-cormorant-garamond: "Cormorant Garamond", Georgia, serif;
+  --font-poppins: "Poppins", system-ui, -apple-system, sans-serif;
+  --font-tiro-devanagari: "Tiro Devanagari Hindi", "Noto Serif Devanagari", serif;
+  --theme-primary: #800020;
+  --theme-primary-dark: #520014;
+  --theme-primary-light: #a62643;
+  --theme-accent: #d4af37;
+  --theme-accent-light: #f2d57e;
+  --theme-secondary: #1b5e3a;
+  --theme-surface: #fff8e7;
+  --theme-surface-alt: #f9eed6;
+  --theme-ink: #2c1115;
+  --theme-ink-muted: #6a484d;
+  --theme-border: #d4af37;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--theme-surface);
+  color: var(--theme-ink);
+  font-family: var(--font-poppins), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Gold Shimmer Effect for Couple Names */
+.gold-shimmer-text {
+  background: linear-gradient(
+    90deg,
+    var(--theme-primary) 0%,
+    var(--theme-accent) 40%,
+    var(--theme-primary-light) 65%,
+    var(--theme-primary) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+
+/* Phulkari Inspired Geometric Frame */
+.phulkari-frame {
+  border: 2px solid var(--theme-accent);
+  box-shadow:
+    inset 0 0 0 4px var(--theme-surface),
+    inset 0 0 0 6px rgba(212, 175, 55, 0.35),
+    0 18px 40px -14px rgba(82, 0, 20, 0.2);
+}
+
+/* Luxury Card Elevation */
+.royal-card {
+  position: relative;
+  border: 1px solid rgba(212, 175, 55, 0.55);
+  box-shadow:
+    0 10px 28px -10px rgba(82, 0, 20, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease;
+}
+
+.royal-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--theme-accent);
+  box-shadow:
+    0 20px 38px -12px rgba(82, 0, 20, 0.22),
+    0 0 0 1px rgba(212, 175, 55, 0.35);
+}
+
+/* Subtle Royal Silk Pattern Background */
+.royal-pattern-bg {
+  background-image: radial-gradient(
+    rgba(212, 175, 55, 0.16) 1px,
+    transparent 1px
+  );
+  background-size: 24px 24px;
+}
+
+/* Lightweight Falling Marigold Petals */
+@keyframes petalFall {
+  0% {
+    transform: translateY(-10vh) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  90% {
+    opacity: 0.75;
+  }
+  100% {
+    transform: translateY(108vh) translateX(40px) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+.petal-fall {
+  animation-name: petalFall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .gold-shimmer-text,
+  .petal-fall,
+  .animate-spin-slow,
+  .animate-flame {
+    animation: none !important;
+  }
+}
