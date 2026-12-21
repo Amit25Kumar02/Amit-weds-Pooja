@@ -178,7 +178,7 @@ export const weddingConfig: WeddingConfig = {
   vadhuPaksh: {
     familyName: "Reddu Family",
     gotra: "Reddu",
-    gaon: "Balak (Hisar), Haryana",
+    gaon: "Balak (Barwala-Hisar), Haryana",
     father: "Sh. Virender Reddu",
     mother: "Smt. Sunita Devi",
     dadaDadi: null,
@@ -200,7 +200,7 @@ export const weddingConfig: WeddingConfig = {
   brideVenue: {
     // venueName: "",
     address: "Vill. Balak",
-    city: "Hisar, Haryana",
+    city: "Barwala-Hisar, Haryana",
     landmark: null,
     mapsLink: null,
     embedMapUrl: null,
@@ -209,10 +209,10 @@ export const weddingConfig: WeddingConfig = {
 
   baraatLogistics: {
     travelNote: {
-      hi: "बारात ग्राम चितैन (टोहाना-फतेहाबाद) से बालक (हिसार) के लिए पूरे हर्षोल्लास के साथ रवाना होगी।",
-      en: "The Baraat will depart from Vill. Chitain (Tohana-Fatehabad) to Balak (Hisar) with full celebration.",
+      hi: "बारात ग्राम चितैन (टोहाना-फतेहाबाद) से बालक (बरवाला-हिसार) के लिए पूरे हर्षोल्लास के साथ रवाना होगी।",
+      en: "The Baraat will depart from Vill. Chitain (Tohana-Fatehabad) to Balak (Barwala-Hisar) with full celebration.",
       hinglish:
-        "बारात गाँव चितैन (टोहाना-फतेहाबाद) तै बालक (हिसार) खातर धूम-धाम तै रवाना होगी।",
+        "बारात गाँव चितैन (टोहाना-फतेहाबाद) तै बालक (बरवाला-हिसार) खातर धूम-धाम तै रवाना होगी।",
     },
     distanceKm: null, // e.g., 45
     travelTime: null, // e.g., "1 hr 15 mins"
@@ -554,7 +554,7 @@ export const weddingConfig: WeddingConfig = {
         hinglish: "वधु पक्ष द्वारा बारात का स्वागत",
       },
       date: null,
-      startTime: null,
+      startTime: "21:00",
       endTime: null,
       timeOfDay: "night",
       locationRef: "brideVenue",

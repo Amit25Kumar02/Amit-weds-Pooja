@@ -69,7 +69,7 @@ export default function OgImage() {
               marginBottom: "24px",
             }}
           >
-            Ram Ram • Shubh Vivah Nimantran
+            Wedding Invitation
           </div>
 
           <div
@@ -129,7 +129,7 @@ export default function OgImage() {
               color: theme.accentLight,
             }}
           >
-            {`Var Paksh: ${weddingConfig.varPaksh.familyName} • ${weddingConfig.hashtag}`}
+            {`${weddingConfig.varPaksh.familyName} • ${weddingConfig.hashtag}`}
           </div>
         </div>
       </div>

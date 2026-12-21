@@ -4,9 +4,8 @@ import { THEME_PRESETS } from "@/lib/themes";
 import { WeddingProvider } from "@/components/WeddingProvider";
 import "./globals.css";
 
-const titleText = `${weddingConfig.groomName} weds ${weddingConfig.brideName} | Shubh Vivah Nimantran`;
-const descText =
-  "Ram Ram! Aap sabhi ko hamare parivar (Var Paksh) ki taraf se shubh vivah ka saadar amantran hai. Zarur padhaarna ji.";
+const titleText = `${weddingConfig.groomName} weds ${weddingConfig.brideName} | Wedding Invitation`;
+const descText = `You are cordially invited by the ${weddingConfig.varPaksh.familyName} to celebrate the wedding of ${weddingConfig.groomName} & ${weddingConfig.brideName}.`;
 
 export const metadata: Metadata = {
   title: titleText,
