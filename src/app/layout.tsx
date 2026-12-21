@@ -2,12 +2,17 @@ import type { Metadata, Viewport } from "next";
 import { weddingConfig } from "@/config/wedding";
 import { THEME_PRESETS } from "@/lib/themes";
 import { WeddingProvider } from "@/components/WeddingProvider";
+import { formatDateReadable } from "@/lib/utils";
 import "./globals.css";
 
+const readableDate = formatDateReadable(weddingConfig.weddingDate, "en");
 const titleText = `${weddingConfig.groomName} weds ${weddingConfig.brideName} | Wedding Invitation`;
-const descText = `You are cordially invited by the ${weddingConfig.varPaksh.familyName} to celebrate the wedding of ${weddingConfig.groomName} & ${weddingConfig.brideName}.`;
+const descText = readableDate
+  ? `You are cordially invited by the ${weddingConfig.varPaksh.familyName} to celebrate the wedding of ${weddingConfig.groomName} & ${weddingConfig.brideName} on ${readableDate}. Your presence and blessings will make our celebration complete.`
+  : `You are cordially invited by the ${weddingConfig.varPaksh.familyName} to celebrate the wedding of ${weddingConfig.groomName} & ${weddingConfig.brideName}. Your presence and blessings will make our celebration complete.`;
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://amit-weds-pooja.vercel.app"),
   title: titleText,
   description: descText,
   icons: {
@@ -18,6 +23,15 @@ export const metadata: Metadata = {
     description: descText,
     type: "website",
     locale: "en_IN",
+    url: "https://amit-weds-pooja.vercel.app",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: titleText,
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
